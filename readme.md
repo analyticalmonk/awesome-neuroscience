@@ -126,6 +126,8 @@ MOOCs may be patterned on a college or university course or may be less structur
 - [BIDS](https://bids.neuroimaging.io/) - Brain Imaging Data Structure: community standard for organizing neuroimaging and behavioral data, supported by most modern neuroimaging tools.
 - [OpenNeuro](https://openneuro.org/) - Free and open platform for sharing and analyzing neuroimaging data (MRI, MEG, EEG, iEEG, ECoG, ASL, PET).
 
+- [Bad Apple!! with Hodgkin-Huxley axons](https://github.com/zenoamo/bad-apple-hodgkin-huxley) - Video and audio rendered through 172,800 simulated squid giant axon models (one per pixel) plus 8,192 for audio, with numerical validation.
+
 ## Contribute
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
