@@ -55,7 +55,8 @@ Software, libraries and frameworks for development purposes.
 - [Monty](https://github.com/thousandbrainsproject/tbp.monty) - Sensorimotor learning framework based on the thousand brains theory of the neocortex.
 - [PyNoetic](https://github.com/NeuroDiag/PyNoetic-official) - A Modular Python Framework for No-Code Development of EEG Brain-Computer Interfaces supporting end-to-end BCI design. 
 - [PCNtoolkit](https://github.com/predictive-clinical-neuroscience/PCNtoolkit) - Toolbox for normative modelling of neuroimaging and other clinical data.
- 
+- [MotorAssistEnv](https://github.com/VirusHacks/parkinson-disease) - Research simulator for comparing closed-loop deep brain stimulation controllers in Parkinson's-inspired motor tasks, with OpenEnv and Gymnasium interfaces and reproducible policy evaluation.
+
 ### Matlab
 
 - [Brain Dynamics Toolbox](https://bdtoolbox.org/) - Open software for simulating dynamical systems in neuroscience.
