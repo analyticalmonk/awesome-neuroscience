@@ -43,6 +43,7 @@ Software, libraries and frameworks for development purposes.
  - [SpikeInterface](https://github.com/SpikeInterface/spikeinterface) - Framework designed to unify spike-sorting technologies
  - [NiMARE](https://nimare.readthedocs.io/en/latest/) - NiMARE is a Python package for neuroimaging meta-analyses
 - [DeepLabCut](https://github.com/DeepLabCut/DeepLabCut) - Markerless pose estimation toolkit for animal behavior analysis using transfer learning with deep neural networks.
+- [SimBA](https://github.com/sgoldenlab/simba) - Toolkit for classifying behaviours in experimental animals using pose-estimation data.
 - [CaImAn](https://github.com/flatironinstitute/CaImAn) - Computational toolbox for large-scale calcium imaging data analysis, including motion correction, source extraction, and deconvolution.
 - [Elephant](https://github.com/NeuralEnsemble/elephant) - Library for the analysis of electrophysiology data, providing tools for spike train statistics, signal processing, and connectivity analysis.
 - [NEURON](https://github.com/neuronsimulator/nrn) - Simulation environment for modeling individual neurons and networks of neurons, widely used in computational and systems neuroscience.
