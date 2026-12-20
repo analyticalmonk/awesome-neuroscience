@@ -73,6 +73,7 @@ Software, libraries and frameworks for development purposes.
 - [Brainbrowser](https://github.com/aces/brainbrowser) - Library exposing set of web-based 3D visualization tools primarily targetting neuroimaging.
 - [jsPsych](https://www.jspsych.org/) - Library for creating and running behavioural experiments in a web browser.
 - [BrainPilot](https://github.com/NeuroAIHub/BrainPilot) - Open-source TypeScript multi-agent research platform for literature review, neural data analysis, coding, and writing, with cloud access and inspectable execution traces.
+- [3D_brain](https://github.com/sonia1maslova/3D-brain) - Browser-based 3D brain atlas workbench (AAL3, Glasser 360, HCP-1065 white-matter tracts, Yeo/DU15NET networks, mouse/macaque atlases) with MNI coordinate lookup and a Zotero 7+ plugin.
 
 ### R
 - [nat: NeuroAnatomy Toolbox](https://github.com/jefferis/nat) - Package for the (3D) visualisation and analysis of biological image data, especially tracings of single neurons.
