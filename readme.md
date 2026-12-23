@@ -73,6 +73,7 @@ Software, libraries and frameworks for development purposes.
 - [Brainbrowser](https://github.com/aces/brainbrowser) - Library exposing set of web-based 3D visualization tools primarily targetting neuroimaging.
 - [jsPsych](https://www.jspsych.org/) - Library for creating and running behavioural experiments in a web browser.
 - [BrainPilot](https://github.com/NeuroAIHub/BrainPilot) - Open-source TypeScript multi-agent research platform for literature review, neural data analysis, coding, and writing, with cloud access and inspectable execution traces.
+- [Open Psychology Paradigms & DOPSYCHO Demos](https://github.com/max7107118046-web/open-psychology-paradigms) - MIT-licensed zero-CDN offline jsPsych cognitive paradigms (Stroop, Flanker, Go/No-Go, 2-Back) with zero-login browser-runnable demos ([Stroop](https://www.dopsycho.com/demos/stroop-test-online), [N-Back](https://www.dopsycho.com/demos/n-back-working-memory-test), [Reaction Time](https://www.dopsycho.com/demos/reaction-time-test)).
 
 ### R
 - [nat: NeuroAnatomy Toolbox](https://github.com/jefferis/nat) - Package for the (3D) visualisation and analysis of biological image data, especially tracings of single neurons.
