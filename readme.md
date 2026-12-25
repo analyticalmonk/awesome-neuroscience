@@ -125,6 +125,7 @@ MOOCs may be patterned on a college or university course or may be less structur
 - [SORTED](https://github.com/PTDZ/SORTED) - SORTED: a list of interesting science ideas and links (cognitive/neuro & data science)
 - [BIDS](https://bids.neuroimaging.io/) - Brain Imaging Data Structure: community standard for organizing neuroimaging and behavioral data, supported by most modern neuroimaging tools.
 - [OpenNeuro](https://openneuro.org/) - Free and open platform for sharing and analyzing neuroimaging data (MRI, MEG, EEG, iEEG, ECoG, ASL, PET).
+- [Brain Speed Tests](https://z-ax.com/mindspeed/tests/) - Ten free in-browser versions of classic cognitive tasks (simple, choice and auditory reaction time, Stroop, go/no-go, digit span, sequence memory, chimp test, matrix reasoning) that run locally with no account.
 
 ## Contribute
 
