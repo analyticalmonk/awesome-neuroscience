@@ -138,4 +138,3 @@ Contributions welcome! Read the [contribution guidelines](contributing.md) first
 
 To the extent possible under law, [Akash Tandon](https://github.com/analyticalmonk) has waived all copyright and
 related or neighboring rights to this work.
-[EEGKit](https://github.com/Amirzamani1l/eegkit) - Python toolkit for EEG motor-imagery classification with CSP+LDA and EEGNet, PSD visualization, 
