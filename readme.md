@@ -55,7 +55,8 @@ Software, libraries and frameworks for development purposes.
 - [Monty](https://github.com/thousandbrainsproject/tbp.monty) - Sensorimotor learning framework based on the thousand brains theory of the neocortex.
 - [PyNoetic](https://github.com/NeuroDiag/PyNoetic-official) - A Modular Python Framework for No-Code Development of EEG Brain-Computer Interfaces supporting end-to-end BCI design. 
 - [PCNtoolkit](https://github.com/predictive-clinical-neuroscience/PCNtoolkit) - Toolbox for normative modelling of neuroimaging and other clinical data.
- 
+- [EEGKit](https://github.com/Amirzamani1l/eegkit) - Python toolkit for EEG motor-imagery classification with CSP+LDA and EEGNet, PSD visualization, and an interactive demo.
+
 ### Matlab
 
 - [Brain Dynamics Toolbox](https://bdtoolbox.org/) - Open software for simulating dynamical systems in neuroscience.
